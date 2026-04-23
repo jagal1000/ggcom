@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG U+ 성북구청점 - 우리동네 통신 1등 매장</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; overflow-x: hidden; }
+        .uplus-pink { color: #E6007E; }
+        .uplus-bg-pink { background-color: #E6007E; }
+        .uplus-bg-pink:hover { background-color: #C5006B; }
+        
+        /* 애니메이션 효과 */
+        .fade-in { animation: fadeIn 1s ease-out forwards; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 히어로 배경 그라데이션 */
+        .hero-section {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://images.unsplash.com/photo-1556740734-7f951478798c?auto=format&fit=crop&q=80&w=2070') center/cover;
+        }
+
+        html { scroll-behavior: smooth; }
+        
+        .floating-button {
+            box-shadow: 0 10px 25px rgba(230, 0, 126, 0.4);
+        }
+
+        /* 입력 폼 포커스 효과 */
+        .form-input:focus {
+            border-color: #E6007E;
+            box-shadow: 0 0 0 3px rgba(230, 0, 126, 0.1);
+            outline: none;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- Top Info Bar -->
+    <div class="uplus-bg-pink text-white text-center py-2 text-xs md:text-sm font-medium">
+        <i class="fas fa-bullhorn mr-2"></i> 이번 달 성북구청점 단독! 기기변경 시 사은품 100% 증정 이벤트 중
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
+        <div class="container mx-auto px-4 h-16 md:h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl md:text-3xl font-black uplus-pink tracking-tighter">LG U<span class="text-gray-900">+</span></span>
+                <div class="h-6 w-[1px] bg-gray-300 mx-2 hidden sm:block"></div>
+                <span class="text-sm md:text-base font-bold text-gray-700">성북구청점</span>
+            </div>
+            
+            <nav class="hidden lg:flex space-x-10 font-bold text-gray-600">
+                <a href="#benefits" class="hover:uplus-pink transition">매장혜택</a>
+                <a href="#services" class="hover:uplus-pink transition">주요서비스</a>
+                <a href="#consulting" class="hover:uplus-pink transition">상담신청</a>
+                <a href="#location" class="hover:uplus-pink transition">오시는길</a>
+            </nav>
+
+            <a href="#consulting" 
+               class="uplus-bg-pink text-white px-4 md:px-6 py-2 md:py-2.5 rounded-full text-sm font-bold shadow-lg transition transform hover:scale-105">
+                상담 예약하기
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-20 md:py-32 relative overflow-hidden">
+        <div class="container mx-auto px-4 flex flex-col items-center text-center">
+            <div class="fade-in">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-pink-100 text-pink-600 font-bold text-sm mb-6">성북구청 공식 1등 대리점</span>
+                <h1 class="text-4xl md:text-6xl font-black leading-[1.2] mb-8">
+                    가장 저렴한 요금제,<br>
+                    가장 친절한 매장<br>
+                    <span class="uplus-pink">유플러스 성북구청점</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-12 max-w-2xl mx-auto leading-relaxed">
+                    복잡한 통신비 계산은 저희에게 맡기세요.<br>
+                    성북구청점이 고객님의 통신비를 꼼꼼하게 다이어트 해드립니다.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#consulting" 
+                       class="uplus-bg-pink text-white px-10 py-5 rounded-2xl font-black text-xl shadow-2xl hover:shadow-pink-200 transition-all flex items-center justify-center gap-3">
+                        <i class="fas fa-edit"></i> 지금 바로 상담신청
+                    </a>
+                    <a href="#location" 
+                       class="bg-white border-2 border-gray-200 text-gray-700 px-10 py-5 rounded-2xl font-black text-xl hover:bg-gray-50 transition-all flex items-center justify-center gap-3">
+                        <i class="fas fa-map-marker-alt"></i> 매장 위치 확인
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Trust Badges -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 text-gray-500 font-medium">
+                <div class="flex items-center gap-2"><i class="fas fa-check-circle uplus-pink"></i> 당일 개통 원칙</div>
+                <div class="flex items-center gap-2"><i class="fas fa-check-circle uplus-pink"></i> 최대 지원금 보장</div>
+                <div class="flex items-center gap-2"><i class="fas fa-check-circle uplus-pink"></i> 데이터 이전 무료</div>
+                <div class="flex items-center gap-2"><i class="fas fa-check-circle uplus-pink"></i> 평생 필름 무상교체</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Why Us -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 mt-8">
+                            <h3 class="text-4xl font-black uplus-pink mb-2">99%</h3>
+                            <p class="font-bold text-gray-700">고객 만족도</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100">
+                            <h3 class="text-4xl font-black uplus-pink mb-2">15년+</h3>
+                            <p class="font-bold text-gray-700">통신 숙련도</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 mt-8">
+                            <h3 class="text-4xl font-black uplus-pink mb-2">0원</h3>
+                            <p class="font-bold text-gray-700">부가서비스 강요</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100">
+                            <h3 class="text-4xl font-black uplus-pink mb-2">1:1</h3>
+                            <p class="font-bold text-gray-700">전담 관리제</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-black mb-6">성북구청점은<br><span class="uplus-pink">정직함</span>이 첫 번째입니다.</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        가장 저렴한 요금제를 찾는 것은 당연합니다. 하지만 더 중요한 것은 나에게 꼭 맞는 요금제를 사용하는 것입니다. 
+                        눈앞의 이익보다 고객님의 가계 통신비 절감을 최우선으로 생각합니다.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 font-bold"><i class="fas fa-heart text-pink-500"></i> 어르신을 위한 쉬운 스마트폰 교육</li>
+                        <li class="flex items-center gap-3 font-bold"><i class="fas fa-heart text-pink-500"></i> 자녀를 위한 키즈폰 안심 설계</li>
+                        <li class="flex items-center gap-3 font-bold"><i class="fas fa-heart text-pink-500"></i> 직장인을 위한 알뜰 결합 할인</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Exclusive Benefits -->
+    <section id="benefits" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black mb-4 underline decoration-pink-300 underline-offset-8">이달의 방문 혜택</h2>
+                <p class="text-gray-500">성북구청점 방문 고객님만을 위한 프리미엄 기프트</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-3xl bg-gray-50 p-10 hover:uplus-bg-pink hover:text-white transition-all duration-500 text-center">
+                    <div class="mb-8 text-5xl uplus-pink group-hover:text-white transition-colors">
+                        <i class="fas fa-mobile"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 tracking-tight">프리미엄 기기 패키지</h3>
+                    <p class="opacity-80 leading-relaxed font-medium">개통 시 고속 충전기, 케이스, 강화유리 필름 등 5종 풀패키지 증정!</p>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-3xl bg-gray-50 p-10 hover:uplus-bg-pink hover:text-white transition-all duration-500 text-center">
+                    <div class="mb-8 text-5xl uplus-pink group-hover:text-white transition-colors">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 tracking-tight">인터넷+TV 결합 할인</h3>
+                    <p class="opacity-80 leading-relaxed font-medium">결합 시 최대 현금 지원 및 매월 통신비 추가 할인 혜택 제공</p>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-3xl bg-gray-50 p-10 hover:uplus-bg-pink hover:text-white transition-all duration-500 text-center">
+                    <div class="mb-8 text-5xl uplus-pink group-hover:text-white transition-colors">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 tracking-tight">제휴카드 특별 할인</h3>
+                    <p class="opacity-80 leading-relaxed font-medium">제휴카드 이용 시 매월 최대 25,000원 추가 할인 설계</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW Section: Lead Form (상담 신청 폼) -->
+    <section id="consulting" class="py-24 bg-gray-50 relative overflow-hidden">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden flex flex-col md:flex-row border border-gray-100">
+                <!-- Form Content Left -->
+                <div class="md:w-5/12 uplus-bg-pink p-12 text-white flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-black mb-6 leading-tight">빠르고 정확한<br>통신비 컨설팅</h2>
+                        <p class="text-pink-100 mb-8 font-medium">
+                            전문 상담원이 정보를 확인한 후<br>
+                            최대 30분 이내에 연락드립니다.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="font-bold">당일 최저가 즉시 확인</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="font-bold">가계 결합 할인액 계산</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <span class="font-bold">단독 사은품 안내</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12">
+                        <p class="text-xs text-pink-200 opacity-80">* 주말/공휴일의 경우 익일 상담이 진행될 수 있습니다.</p>
+                    </div>
+                </div>
+
+                <!-- Form Inputs Right -->
+                <div class="md:w-7/12 p-10 md:p-16">
+                    <form id="leadForm" onsubmit="event.preventDefault(); showSuccess();" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-black text-gray-700 mb-2">성함</label>
+                                <input type="text" required placeholder="홍길동" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 form-input">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-black text-gray-700 mb-2">연락처</label>
+                                <input type="tel" required placeholder="010-0000-0000" class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 form-input">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-black text-gray-700 mb-2">관심 서비스</label>
+                            <select class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 form-input appearance-none">
+                                <option>기기변경 (아이폰/갤럭시)</option>
+                                <option>인터넷 + TV 신규가입</option>
+                                <option>번호이동 (통신사 변경)</option>
+                                <option>요금제 변경 및 결합상담</option>
+                                <option>기타 문의</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-black text-gray-700 mb-2">추가 문의사항 (선택)</label>
+                            <textarea rows="3" placeholder="희망 모델이나 궁금한 내용을 남겨주세요." class="w-full px-5 py-4 rounded-xl bg-gray-50 border border-gray-200 form-input"></textarea>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <input type="checkbox" required id="privacy" class="mt-1.5 h-4 w-4 rounded border-gray-300 text-pink-600 focus:ring-pink-500">
+                            <label for="privacy" class="text-xs text-gray-500 leading-normal">
+                                [필수] 개인정보 수집 및 이용에 동의합니다. 수집된 정보는 상담 목적 이외에 사용되지 않습니다.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="w-full uplus-bg-pink text-white py-5 rounded-2xl font-black text-xl shadow-xl transition-all active:scale-95">
+                            상담 신청 완료하기
+                        </button>
+                    </form>
+
+                    <!-- Success Message (Hidden) -->
+                    <div id="successMsg" class="hidden text-center py-12">
+                        <div class="w-20 h-20 bg-green-100 text-green-500 rounded-full flex items-center justify-center text-4xl mx-auto mb-6">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <h4 class="text-2xl font-black mb-2">신청이 완료되었습니다!</h4>
+                        <p class="text-gray-500 mb-8">성북구청점 상담원이 곧 연락드리겠습니다.</p>
+                        <button onclick="resetForm()" class="text-gray-400 font-bold hover:text-gray-600 underline">다시 작성하기</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Services Grid -->
+    <section id="services" class="py-24 bg-gray-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-black mb-16">전문적인 <span class="uplus-pink">통신 솔루션</span></h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-8 border border-white/10 rounded-2xl hover:bg-white/5 transition cursor-default">
+                    <i class="fas fa-microchip text-3xl uplus-pink mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">최신 기종 즉시 개통</h4>
+                    <p class="text-gray-400 text-sm">아이폰 15, 갤럭시 S24 등 인기 모델 재고 다량 보유</p>
+                </div>
+                <div class="p-8 border border-white/10 rounded-2xl hover:bg-white/5 transition cursor-default">
+                    <i class="fas fa-network-wired text-3xl uplus-pink mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">초고속 인터넷 가입</h4>
+                    <p class="text-gray-400 text-sm">기가 인터넷과 프리미엄 IPTV의 완벽한 조화</p>
+                </div>
+                <div class="p-8 border border-white/10 rounded-2xl hover:bg-white/5 transition cursor-default">
+                    <i class="fas fa-dog text-3xl uplus-pink mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">U+ 홈 IoT/펫케어</h4>
+                    <p class="text-gray-400 text-sm">집 밖에서도 안심할 수 있는 홈 보안 솔루션</p>
+                </div>
+                <div class="p-8 border border-white/10 rounded-2xl hover:bg-white/5 transition cursor-default">
+                    <i class="fas fa-user-check text-3xl uplus-pink mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3">전문 업무 지원</h4>
+                    <p class="text-gray-400 text-sm">명의변경, 요금수납 등 일반 CS 업무 상시 지원</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Location -->
+    <section id="location" class="py-24 bg-white">
+        <div class="container mx-auto px-4 text-center mb-12">
+            <h2 class="text-4xl font-black mb-4">매장 오시는 길</h2>
+            <p class="text-gray-500 font-bold">성북구청 정문 바로 맞은편!</p>
+        </div>
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8 bg-gray-50 rounded-[3rem] overflow-hidden shadow-lg border border-gray-100">
+                <div class="lg:w-3/5 h-[400px] bg-gray-200 relative">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                        <i class="fas fa-map-marked-alt text-5xl uplus-pink mb-4"></i>
+                        <p class="font-black text-xl">지도 API 영역</p>
+                        <p class="text-gray-500 mt-2">서울 성북구 삼선동 성북구청 정문 앞</p>
+                    </div>
+                </div>
+                <div class="lg:w-2/5 p-12 flex flex-col justify-center">
+                    <div class="space-y-8">
+                        <div>
+                            <h5 class="text-xs font-black text-pink-600 mb-2">영업시간</h5>
+                            <p class="text-xl font-black text-gray-800 leading-snug">
+                                평일 10:00 ~ 20:00<br>
+                                주말 11:00 ~ 19:00
+                            </p>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-black text-pink-600 mb-2">매장문의</h5>
+                            <p class="text-xl font-black text-gray-800 leading-snug">
+                                전화/톡톡 문의 환영<br>
+                                주차 지원 가능 (구청 주차장)
+                            </p>
+                        </div>
+                        <a href="https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EC%9C%A0%ED%94%8C%EB%9F%AC%EC%8A%A4+%EC%84%B1%EB%B6%81%EA%B5%AC%EC%B2%AD" 
+                           target="_blank" class="inline-flex items-center gap-2 uplus-pink font-black text-lg group">
+                            네이버 플레이스 상세 정보 <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-20 pb-10 border-t border-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-10 mb-10 text-center md:text-left">
+                <div>
+                    <span class="text-3xl font-black uplus-pink tracking-tighter">LG U+ <span class="text-gray-900">성북구청점</span></span>
+                    <p class="mt-4 text-sm text-gray-500 font-medium">서울 성북구 삼선동 | 공식 인증 대리점 | 고객 만족 1위</p>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=%EC%9C%A0%ED%94%8C%EB%9F%AC%EC%8A%A4+%EC%84%B1%EB%B6%81%EA%B5%AC%EC%B2%AD" class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center hover:bg-pink-100 hover:text-pink-600 transition"><i class="fas fa-search"></i></a>
+                    <a href="#" class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center hover:bg-pink-100 hover:text-pink-600 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center hover:bg-pink-100 hover:text-pink-600 transition"><i class="fas fa-blog"></i></a>
+                </div>
+            </div>
+            <div class="text-center pt-8 border-t border-gray-100 text-[10px] text-gray-400">
+                &copy; 2024 LG U+ Seongbuk. 본 페이지는 홍보 및 마케팅 목적으로 제작되었습니다.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="#consulting" class="uplus-bg-pink text-white px-6 py-4 rounded-full shadow-2xl floating-button font-black flex items-center gap-3 transform hover:scale-105 transition-all">
+            <i class="fas fa-paper-plane"></i>
+            <span class="hidden sm:inline">무료 상담 신청</span>
+        </a>
+    </div>
+
+    <script>
+        function showSuccess() {
+            document.getElementById('leadForm').classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+        }
+
+        function resetForm() {
+            document.getElementById('leadForm').classList.remove('hidden');
+            document.getElementById('successMsg').classList.add('hidden');
+            document.getElementById('leadForm').reset();
+        }
+    </script>
+
+</body>
+</html>
